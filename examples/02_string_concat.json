@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "string.concat",
+      "pos": [0, 0],
+      "params": [
+        { "name": "a", "type": "string", "value": "Hello ", "expose": false },
+        { "name": "b", "type": "string", "value": "BananaFlow", "expose": false },
+        { "name": "out", "type": "string", "value": "", "expose": true }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "string.concat",
+      "pos": [300, 0],
+      "params": [
+        { "name": "a", "type": "string", "value": "", "expose": true },
+        { "name": "b", "type": "string", "value": "!", "expose": false },
+        { "name": "out", "type": "string", "value": "", "expose": true }
+      ]
+    }
+  ],
+  "links": [
+    { "fromNode": 1, "fromParam": "out", "toNode": 2, "toParam": "a" }
+  ],
+  "customDefs": []
+}

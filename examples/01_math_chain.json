@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "math.add",
+      "pos": [0, 0],
+      "params": [
+        { "name": "a", "type": "int", "value": 2, "expose": false },
+        { "name": "b", "type": "int", "value": 3, "expose": false },
+        { "name": "sum", "type": "int", "value": 0, "expose": true }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "math.add",
+      "pos": [260, 0],
+      "params": [
+        { "name": "a", "type": "int", "value": 0, "expose": true },
+        { "name": "b", "type": "int", "value": 10, "expose": false },
+        { "name": "sum", "type": "int", "value": 0, "expose": true }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "logic.if",
+      "pos": [520, 0],
+      "params": [
+        { "name": "cond", "type": "bool", "value": true, "expose": false },
+        { "name": "a", "type": "int", "value": 0, "expose": true },
+        { "name": "b", "type": "int", "value": 100, "expose": false },
+        { "name": "out", "type": "int", "value": 0, "expose": true }
+      ]
+    }
+  ],
+  "links": [
+    { "fromNode": 1, "fromParam": "sum", "toNode": 2, "toParam": "a" },
+    { "fromNode": 2, "fromParam": "sum", "toNode": 3, "toParam": "a" }
+  ],
+  "customDefs": []
+}

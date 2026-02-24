@@ -1,0 +1,2024 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mingw32-make.exe"
+    candidate_directories:
+      - "D:/Qt/6.10.2/mingw_64/bin/"
+      - "D:/Qt/6.10.2/mingw_64/sbin/"
+      - "D:/Qt/6.10.2/mingw_64/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "c:/MinGW/bin/"
+      - "/MinGW/bin/"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/"
+    searched_directories:
+      - "D:/Qt/6.10.2/mingw_64/bin/mingw32-make.exe.com"
+      - "D:/Qt/6.10.2/mingw_64/bin/mingw32-make.exe"
+      - "D:/Qt/6.10.2/mingw_64/sbin/mingw32-make.exe.com"
+      - "D:/Qt/6.10.2/mingw_64/sbin/mingw32-make.exe"
+      - "D:/Qt/6.10.2/mingw_64/mingw32-make.exe.com"
+      - "D:/Qt/6.10.2/mingw_64/mingw32-make.exe"
+      - "D:/ProgramData/miniconda3/mingw32-make.exe.com"
+      - "D:/ProgramData/miniconda3/mingw32-make.exe"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/mingw32-make.exe.com"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/mingw32-make.exe"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/mingw32-make.exe.com"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/mingw32-make.exe"
+      - "D:/ProgramData/miniconda3/Library/bin/mingw32-make.exe.com"
+      - "D:/ProgramData/miniconda3/Library/bin/mingw32-make.exe"
+      - "D:/ProgramData/miniconda3/Scripts/mingw32-make.exe.com"
+      - "D:/ProgramData/miniconda3/Scripts/mingw32-make.exe"
+      - "D:/ProgramData/miniconda3/bin/mingw32-make.exe.com"
+      - "D:/ProgramData/miniconda3/bin/mingw32-make.exe"
+      - "D:/ProgramData/miniconda3/condabin/mingw32-make.exe.com"
+      - "D:/ProgramData/miniconda3/condabin/mingw32-make.exe"
+      - "C:/Windows/System32/mingw32-make.exe.com"
+      - "C:/Windows/System32/mingw32-make.exe"
+      - "C:/Windows/mingw32-make.exe.com"
+      - "C:/Windows/mingw32-make.exe"
+      - "C:/Windows/System32/wbem/mingw32-make.exe.com"
+      - "C:/Windows/System32/wbem/mingw32-make.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe.com"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe"
+      - "D:/Program Files/nodejs/mingw32-make.exe.com"
+      - "D:/Program Files/nodejs/mingw32-make.exe"
+      - "C:/Program Files/Intel/WiFi/bin/mingw32-make.exe.com"
+      - "C:/Program Files/Intel/WiFi/bin/mingw32-make.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mingw32-make.exe.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mingw32-make.exe"
+      - "D:/MATLAB/R2018a/runtime/win64/mingw32-make.exe.com"
+      - "D:/MATLAB/R2018a/runtime/win64/mingw32-make.exe"
+      - "D:/MATLAB/R2018a/bin/mingw32-make.exe.com"
+      - "D:/MATLAB/R2018a/bin/mingw32-make.exe"
+      - "C:/Program Files/Git/cmd/mingw32-make.exe.com"
+      - "C:/Program Files/Git/cmd/mingw32-make.exe"
+      - "C:/Program Files/CMake/bin/mingw32-make.exe.com"
+      - "C:/Program Files/CMake/bin/mingw32-make.exe"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/mingw32-make.exe.com"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/mingw32-make.exe"
+      - "D:/Programs/Microsoft VS Code/bin/mingw32-make.exe.com"
+      - "D:/Programs/Microsoft VS Code/bin/mingw32-make.exe"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/mingw32-make.exe.com"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/mingw32-make.exe"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/mingw32-make.exe.com"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/mingw32-make.exe"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/mingw32-make.exe.com"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/mingw32-make.exe"
+      - "/REGISTRY-NOTFOUND/bin/mingw32-make.exe.com"
+      - "/REGISTRY-NOTFOUND/bin/mingw32-make.exe"
+      - "c:/MinGW/bin/mingw32-make.exe.com"
+      - "c:/MinGW/bin/mingw32-make.exe"
+      - "/MinGW/bin/mingw32-make.exe.com"
+      - "/MinGW/bin/mingw32-make.exe"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/mingw32-make.exe.com"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/mingw32-make.exe"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: --c++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--c++'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: --ec++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--ec++'; did you mean '-Weffc++'?
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+      
+      The output was:
+      1
+      g++.exe: warning: '-mcpu=' is deprecated; use '-mtune=' or '-march=' instead
+      g++.exe: error: unrecognized command-line option '--target=arm-arm-none-eabi'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c;-I__does_not_exist__ 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: --c++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--c++'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: --ec++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--ec++'; did you mean '-Weffc++'?
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+      
+      The output was:
+      1
+      g++.exe: warning: '-mcpu=' is deprecated; use '-mtune=' or '-march=' instead
+      g++.exe: error: unrecognized command-line option '--target=arm-arm-none-eabi'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c;-I__does_not_exist__ 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:1303 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:86 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+      g++.exe: fatal error: no input files
+      compilation terminated.
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:1303 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:86 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+      g++.exe: fatal error: no input files
+      compilation terminated.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/ar.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/ar.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/ranlib.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/ranlib.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/strip.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/strip.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/ld.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/ld.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/nm.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/nm.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/objdump.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/objdump.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/objcopy.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/objcopy.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/readelf.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/readelf.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/dlltool.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/dlltool.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/addr2line.com"
+    found: "D:/Qt/Tools/mingw1310_64/bin/addr2line.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/ProgramData/miniconda3/"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/"
+      - "D:/ProgramData/miniconda3/Library/bin/"
+      - "D:/ProgramData/miniconda3/Scripts/"
+      - "D:/ProgramData/miniconda3/bin/"
+      - "D:/ProgramData/miniconda3/condabin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Program Files/nodejs/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "D:/MATLAB/R2018a/runtime/win64/"
+      - "D:/MATLAB/R2018a/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/"
+    searched_directories:
+      - "D:/Qt/Tools/mingw1310_64/bin/tapi.com"
+      - "D:/Qt/Tools/mingw1310_64/bin/tapi.exe"
+      - "D:/Qt/Tools/mingw1310_64/bin/tapi"
+      - "D:/ProgramData/miniconda3/tapi.com"
+      - "D:/ProgramData/miniconda3/tapi.exe"
+      - "D:/ProgramData/miniconda3/tapi"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/tapi.com"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/tapi.exe"
+      - "D:/ProgramData/miniconda3/Library/mingw-w64/bin/tapi"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/tapi.com"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/tapi.exe"
+      - "D:/ProgramData/miniconda3/Library/usr/bin/tapi"
+      - "D:/ProgramData/miniconda3/Library/bin/tapi.com"
+      - "D:/ProgramData/miniconda3/Library/bin/tapi.exe"
+      - "D:/ProgramData/miniconda3/Library/bin/tapi"
+      - "D:/ProgramData/miniconda3/Scripts/tapi.com"
+      - "D:/ProgramData/miniconda3/Scripts/tapi.exe"
+      - "D:/ProgramData/miniconda3/Scripts/tapi"
+      - "D:/ProgramData/miniconda3/bin/tapi.com"
+      - "D:/ProgramData/miniconda3/bin/tapi.exe"
+      - "D:/ProgramData/miniconda3/bin/tapi"
+      - "D:/ProgramData/miniconda3/condabin/tapi.com"
+      - "D:/ProgramData/miniconda3/condabin/tapi.exe"
+      - "D:/ProgramData/miniconda3/condabin/tapi"
+      - "C:/Windows/System32/tapi.com"
+      - "C:/Windows/System32/tapi.exe"
+      - "C:/Windows/System32/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/System32/wbem/tapi.com"
+      - "C:/Windows/System32/wbem/tapi.exe"
+      - "C:/Windows/System32/wbem/tapi"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/System32/OpenSSH/tapi.com"
+      - "C:/Windows/System32/OpenSSH/tapi.exe"
+      - "C:/Windows/System32/OpenSSH/tapi"
+      - "D:/Program Files/nodejs/tapi.com"
+      - "D:/Program Files/nodejs/tapi.exe"
+      - "D:/Program Files/nodejs/tapi"
+      - "C:/Program Files/Intel/WiFi/bin/tapi.com"
+      - "C:/Program Files/Intel/WiFi/bin/tapi.exe"
+      - "C:/Program Files/Intel/WiFi/bin/tapi"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/tapi.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/tapi.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/tapi"
+      - "D:/MATLAB/R2018a/runtime/win64/tapi.com"
+      - "D:/MATLAB/R2018a/runtime/win64/tapi.exe"
+      - "D:/MATLAB/R2018a/runtime/win64/tapi"
+      - "D:/MATLAB/R2018a/bin/tapi.com"
+      - "D:/MATLAB/R2018a/bin/tapi.exe"
+      - "D:/MATLAB/R2018a/bin/tapi"
+      - "C:/Program Files/Git/cmd/tapi.com"
+      - "C:/Program Files/Git/cmd/tapi.exe"
+      - "C:/Program Files/Git/cmd/tapi"
+      - "C:/Program Files/CMake/bin/tapi.com"
+      - "C:/Program Files/CMake/bin/tapi.exe"
+      - "C:/Program Files/CMake/bin/tapi"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/Georgij Xe/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "D:/Programs/Microsoft VS Code/bin/tapi.com"
+      - "D:/Programs/Microsoft VS Code/bin/tapi.exe"
+      - "D:/Programs/Microsoft VS Code/bin/tapi"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/tapi.com"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/tapi.exe"
+      - "C:/Users/Georgij Xe/AppData/Local/GitHubDesktop/bin/tapi"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/tapi.com"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/tapi.exe"
+      - "C:/ProgramData/Georgij Xe/GitHubDesktop/bin/tapi"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/tapi.com"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/tapi.exe"
+      - "C:/Users/Georgij Xe/AppData/Roaming/npm/tapi"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "D:/Qt/6.10.2/mingw_64"
+      ENV{PATH}:
+        - "D:\\ProgramData\\miniconda3"
+        - "D:\\ProgramData\\miniconda3\\Library\\mingw-w64\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\usr\\bin"
+        - "D:\\ProgramData\\miniconda3\\Library\\bin"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\ProgramData\\miniconda3\\bin"
+        - "D:\\ProgramData\\miniconda3\\condabin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "D:\\ProgramData\\miniconda3\\Scripts"
+        - "D:\\Program Files\\nodejs"
+        - "C:\\Program Files\\Intel\\WiFi\\bin"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon"
+        - "D:\\MATLAB\\R2018a\\runtime\\win64"
+        - "D:\\MATLAB\\R2018a\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "d:\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\ProgramData\\Georgij Xe\\GitHubDesktop\\bin"
+        - "C:\\Users\\Georgij Xe\\AppData\\Roaming\\npm"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-8slf1x"
+      binary: "E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-8slf1x"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-8slf1x'
+        
+        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 D:/Qt/Tools/mingw1310_64/bin/mingw32-make.exe -f Makefile cmTC_4ec39/fast
+        D:/Qt/Tools/mingw1310_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_4ec39.dir\\build.make CMakeFiles/cmTC_4ec39.dir/build
+        mingw32-make.exe[1]: Entering directory 'E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-8slf1x'
+        Building CXX object CMakeFiles/cmTC_4ec39.dir/CMakeCXXCompilerABI.cpp.obj
+        D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe    -o CMakeFiles\\cmTC_4ec39.dir\\CMakeCXXCompilerABI.cpp.obj -c "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+        mingw32-make.exe[1]: *** [CMakeFiles\\cmTC_4ec39.dir\\build.make:80: CMakeFiles/cmTC_4ec39.dir/CMakeCXXCompilerABI.cpp.obj] Error 1
+        mingw32-make.exe[1]: Leaving directory 'E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-8slf1x'
+        mingw32-make.exe: *** [Makefile:133: cmTC_4ec39/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Check for working CXX compiler: D:/Qt/Tools/mingw1310_64/bin/g++.exe"
+    directories:
+      source: "E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-adub3w"
+      binary: "E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-adub3w"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-adub3w'
+        
+        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 D:/Qt/Tools/mingw1310_64/bin/mingw32-make.exe -f Makefile cmTC_23c0e/fast
+        D:/Qt/Tools/mingw1310_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_23c0e.dir\\build.make CMakeFiles/cmTC_23c0e.dir/build
+        mingw32-make.exe[1]: Entering directory 'E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-adub3w'
+        Building CXX object CMakeFiles/cmTC_23c0e.dir/testCXXCompiler.cxx.obj
+        D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe    -o CMakeFiles\\cmTC_23c0e.dir\\testCXXCompiler.cxx.obj -c E:\\BANANA\\build\\CMakeFiles\\CMakeScratch\\TryCompile-adub3w\\testCXXCompiler.cxx
+        mingw32-make.exe[1]: *** [CMakeFiles\\cmTC_23c0e.dir\\build.make:80: CMakeFiles/cmTC_23c0e.dir/testCXXCompiler.cxx.obj] Error 1
+        mingw32-make.exe[1]: Leaving directory 'E:/BANANA/build/CMakeFiles/CMakeScratch/TryCompile-adub3w'
+        mingw32-make.exe: *** [Makefile:133: cmTC_23c0e/fast] Error 2
+        
+      exitCode: 2
+...

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "math.mul",
+      "pos": [0, 0],
+      "params": [
+        { "name": "a", "type": "double", "value": 1.5, "expose": false },
+        { "name": "b", "type": "double", "value": 2.0, "expose": false },
+        { "name": "product", "type": "double", "value": 0.0, "expose": true }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "math.mul",
+      "pos": [280, 0],
+      "params": [
+        { "name": "a", "type": "double", "value": 0.0, "expose": true },
+        { "name": "b", "type": "double", "value": 3.0, "expose": false },
+        { "name": "product", "type": "double", "value": 0.0, "expose": true }
+      ]
+    }
+  ],
+  "links": [
+    { "fromNode": 1, "fromParam": "product", "toNode": 2, "toParam": "a" }
+  ],
+  "customDefs": []
+}
